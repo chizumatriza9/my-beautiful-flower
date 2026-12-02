@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Beautiful Flower</title>
+<style>
+    /* Background */
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, #1b1435, #40234f);
+    }
+    /* Flower container */
+    .flower {
+        position: relative;
+        width: 200px;
+        height: 300px;
+    }
+    /* Flower petals */
+    .petal {
+        position: absolute;
+        width: 65px;
+        height: 100px;
+        background: linear-gradient(#ffc1dc, #ff4f9a);
+        border-radius: 50%;
+        left: 68px;
+        top: 35px;
+        transform-origin: bottom center;
+        box-shadow: 0 0 15px pink;
+        animation: bloom 2s ease-out forwards;
+    }
+    .petal:nth-child(1) {
+        --rotation: 0deg;
+    }
+    .petal:nth-child(2) {
+        --rotation: 60deg;
+    }
+    .petal:nth-child(3) {
+        --rotation: 120deg;
+    }
+    .petal:nth-child(4) {
+        --rotation: 180deg;
+    }
+    .petal:nth-child(5) {
+        --rotation: 240deg;
+    }
+    .petal:nth-child(6) {
+        --rotation: 300deg;
+    }
+    /* Flower animation */
+    @keyframes bloom {
+        from {
+            transform: rotate(var(--rotation)) scale(0);
+        }
+        to {
+            transform: rotate(var(--rotation)) scale(1);
+        }
+    }
+    /* Flower centre */
+    .center {
+        position: absolute;
+        width: 48px;
+        height: 48px;
+        background: radial-gradient(circle, #fff3a3, #ffb700);
+        border-radius: 50%;
+        top: 85px;
+        left: 77px;
+        z-index: 5;
+        box-shadow: 0 0 20px gold;
+    }
+    /* Flower stem */
+    .stem {
+        position: absolute;
+        width: 9px;
+        height: 150px;
+        background: #42a64b;
+        top: 125px;
+        left: 96px;
+        border-radius: 10px;
+    }
+    /* Flower leaf */
+    .leaf {
+        position: absolute;
+        width: 55px;
+        height: 30px;
+        background: #65c957;
+        border-radius: 100% 0 100% 0;
+        top: 210px;
+        left: 100px;
+        transform: rotate(-25deg);
+    }
+    /* Text */
+    h2 {
+        color: white;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+<div>
+    <div class="flower">
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="center"></div>
+        <div class="stem"></div>
+        <div class="leaf"></div>
+    </div>
+    <h2>Just for you 🌸</h2>
+</div>
+</body>
+</html>
